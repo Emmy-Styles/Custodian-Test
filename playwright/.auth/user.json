@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "X-Custodian-Token",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhY3RpdmVTdWJzY3JpcHRpb24iOnRydWUsImVtYWlsIjoidGVzdGluZ2NzdGRAeW9wbWFpbC5jb20iLCJleHAiOjE3ODkwODA5MzMsImZpcnN0bmFtZSI6IlRlc3RpbmciLCJsYXN0bmFtZSI6IkN1c3RvZGlhbiIsInVzZXJJZCI6IjAxOWY2YTA0LTY1YzgtNzk0MC1hMDE1LTY0NjhhYThiOTE0YSIsInVzZXJSb2xlIjoxLCJ1c2VyUm9sZUlkIjozfQ.2leNKDY0Bgt4kjfW-rLi4idD46YswdvU7QTSdA0QoRs",
+      "domain": "custodianapitest.izypro.xyz",
+      "path": "/",
+      "expires": 1789080933.126458,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "X-Custodian-Refresh-Token",
+      "value": "019f6a04-65c8-7940-a015-6468aa8b914a:BXaWkrrc1vcck9JXF9JiYNrh437A96S2gEsqsf2abOam0M0tUA92mFR4EqoOPRfq",
+      "domain": "custodianapitest.izypro.xyz",
+      "path": "/",
+      "expires": 1789083633.127241,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://custodian.izypro.xyz",
+      "localStorage": [
+        {
+          "name": "custodian_app_state",
+          "value": "{\"theme\":\"light\",\"language\":\"en\",\"sidebarCollapsed\":false}"
+        }
+      ]
+    }
+  ]
+}
